@@ -1,0 +1,367 @@
+[
+  {
+    "id": "local-1",
+    "title": "Party Jollof Rice (Yoruba)",
+    "image": "https://www.allnigerianrecipes.com/wp-content/uploads/2019/03/nigerian-jollof-rice.jpg",
+    "description": "The legendary smoky Nigerian Jollof, cooked with long-grain parboiled rice.",
+    "youtubeId": "jDbUg4f9EFw",
+    "steps": [
+      "Wash rice in warm water until the water runs clear.",
+      "Blend tomatoes, peppers, and onions; fry with tomato paste until dry.",
+      "Add meat stock, bay leaves, curry, thyme, and seasoning.",
+      "Add rice, cover with foil and lid, and steam on low heat until soft.",
+      "Allow to burn slightly at the bottom for that classic smoky party flavor."
+    ]
+  },
+  {
+    "id": "local-2",
+    "title": "Egusi Soup & Pounded Yam",
+    "image": "https://LowcarbAfrica.com/wp-content/uploads/2018/06/Egusi-Soup-IG-1.jpg",
+    "description": "Melon seed soup thickened with leafy greens, served with smooth iyan.",
+    "youtubeId": "DNLDUslDyTs",
+    "steps": [
+      "Blend Egusi seeds with onions and a little water.",
+      "Boil meat and fish until tender; save the stock.",
+      "Fry palm oil with onions, add the Egusi paste, and fry until it forms lumps.",
+      "Add stock, ground crayfish, and seasoning; simmer for 10 minutes.",
+      "Add washed spinach or bitterleaf and cook for 5 more minutes."
+    ]
+  },
+  {
+    "id": "local-3",
+    "title": "Spicy Beef Suya",
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=800",
+    "description": "Thinly sliced beef marinated in kuli-kuli (peanut) spice and grilled.",
+    "youtubeId": "c27vMVHEJJ4",
+    "steps": [
+      "Slice beef thinly into wide strips.",
+      "Coat the meat thoroughly with Yaji (Suya spice) mixed with oil and salt.",
+      "Thread the meat onto skewers in a flat, accordion style.",
+      "Grill over hot charcoal or in a high-heat oven until cooked through.",
+      "Serve with sliced onions, cabbage, and extra Yaji spice."
+    ]
+  },
+  {
+    "id": "local-4",
+    "title": "Efo Riro (Yoruba)",
+    "image": "https://www.foodnify.com/wp-content/uploads/2024/09/efo-riro.jpg",
+    "description": "Rich Yoruba spinach stew cooked with palm oil, crayfish, and assorted meats.",
+    "youtubeId": "lxCY5fObe30",
+    "steps": [
+      "Blanch spinach in hot water, then immediately shock in cold water and squeeze out liquid.",
+      "Coarsely blend peppers and onions; fry in palm oil with locust beans (iru).",
+      "Add cooked assorted meats (shaki, kpomo, beef) and smoked fish.",
+      "Season with crayfish and salt; simmer until the sauce is thick.",
+      "Stir in the spinach and cook for only 2-3 minutes to keep it green."
+    ]
+  },
+  {
+    "id": "local-5",
+    "title": "Amala & Ewedu (Yoruba)",
+    "image": "images/amala.jpg",
+    "description": "Yam flour swallow served with jute leaf soup and gbegiri.",
+    "youtubeId": "BiuFN2FZyng",
+    "steps": [
+      "Bring water to a boil, reduce heat, and whisk in yam flour (elubo) until smooth.",
+      "Add a little hot water, cover, and steam for 5 minutes before final turning.",
+      "Boil Ewedu leaves with potash until soft, then whisk or blend.",
+      "Add locust beans and crayfish to the Ewedu.",
+      "Serve hot with bean soup (Gbegiri) and spicy stew (Abula style)."
+    ]
+  },
+  {
+    "id": "local-6",
+    "title": "Asun (Spicy Roasted Goat) (Yoruba)",
+    "image": "https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800",
+    "description": "Chopped goat meat roasted with a massive amount of habanero peppers.",
+    "youtubeId": "LBp1Zn4eMsA",
+    "steps": [
+      "Roast or grill the goat meat until tender and slightly charred.",
+      "Cut the meat into small bite-sized pieces.",
+      "Coarsely blend a large amount of habanero peppers and onions.",
+      "Sauté the peppers in oil, add the meat, and toss until well coated.",
+      "Garnish with sliced onions and green peppers."
+    ]
+  },
+  {
+    "id": "local-7",
+    "title": "Moin Moin",
+    "image": "images/moinmoin.jpeg",
+    "description": "Steamed bean pudding made from blended beans, peppers, and spices.",
+    "youtubeId": "YZ6V1CeP3TU",
+    "steps": [
+      "Peel beans and blend with peppers and onions into a very smooth paste.",
+      "Incorporate vegetable oil, stock, seasoning, and crayfish into the paste.",
+      "Stir in optional fillings like boiled eggs, fish, or corned beef.",
+      "Scoop into leaves or foil containers and seal tightly.",
+      "Steam in a pot with a little water for 45-60 minutes until set."
+    ]
+  },
+  {
+    "id": "local-8",
+    "title": "Abacha (African Salad)",
+    "image": "https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?q=80&w=800",
+    "description": "Cassava flakes infused with palm oil, ugba, and garden eggs.",
+    "youtubeId": "0bojPYzHvY8",
+    "steps": [
+      "Soak processed Abacha in warm water for 2 minutes and drain.",
+      "Mix palm oil and potash water (ncha) in a bowl until it turns into a yellow paste.",
+      "Add ground pepper, crayfish, onions, and ugba to the paste.",
+      "Stir in the Abacha until every strand is coated in the oil mixture.",
+      "Garnish with garden eggs, utazi leaves, and fried fish."
+    ]
+  },
+  {
+    "id": "local-9",
+    "title": "Boli and Grilled Fish",
+    "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?q=80&w=800",
+    "description": "Roasted ripe plantain served with spicy grilled mackerel.",
+    "youtubeId": "quk1Kk4Ut_4",
+    "steps": [
+      "Peel ripe but firm plantains.",
+      "Grill plantains over medium charcoal or in an oven until golden brown.",
+      "Marinate mackerel with pepper, ginger, garlic, and oil.",
+      "Grill the fish alongside the plantains until charred and juicy.",
+      "Serve with a spicy palm oil and pepper dipping sauce."
+    ]
+  },
+  {
+    "id": "local-10",
+    "title": "Assorted Pepper Soup",
+    "image": "https://images.pexels.com/photos/1109197/pexels-photo-1109197.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "description": "A light, spicy, and aromatic broth made with traditional herbs.",
+    "youtubeId": "h1_F0wMF2SQ",
+    "steps": [
+      "Clean meat thoroughly and boil with onions and seasoning until half-cooked.",
+      "Add pepper soup spice mix (ehu, uda, uziza) and ground scotch bonnets.",
+      "Add more water and cook until the meat is very tender.",
+      "Adjust salt and pepper levels.",
+      "Garnish with fresh scent leaves or uziza leaves before serving."
+    ]
+  },
+  {
+    "id": "local-11",
+    "title": "Gbegiri (Yoruba)",
+    "image": "images/Gbegiri.jpg",
+    "description": "Traditional bean soup, often served with Amala.",
+    "youtubeId": "SNNdCLI0Buw",
+    "steps": [
+      "Boil peeled beans with a little potash until they are extremely soft.",
+      "Mash the beans or blend them and pass through a sieve for a smooth texture.",
+      "Heat palm oil in a pot, add onions and the bean puree.",
+      "Add ground pepper, crayfish, and seasoning cubes.",
+      "Simmer on low heat until it reaches a creamy, soup-like consistency."
+    ]
+  },
+  {
+    "id": "local-12",
+    "title": "Iyan(Pounded Yam) (Yoruba)",
+    "image": "images/iyan.jpg",
+    "description": "Smooth, stretchy yam swallow.",
+    "youtubeId": "T7s7ZfGikZA",
+    "steps": [
+      "Peel yam and cut into cubes; boil in unsalted water until soft.",
+      "Place hot yam in a mortar or a pounding machine.",
+      "Pound vigorously until the yam loses its grain and becomes a smooth dough.",
+      "Add a little hot water if needed to adjust the stretchiness.",
+      "Pound for a few more minutes until it is light, fluffy, and lump-free."
+    ]
+  },
+  {
+    "id": "local-13",
+    "title": "Ofe Akwu (Banga) (Igbo)",
+    "image": "images/ofe-akwu.png",
+    "description": "Palm fruit soup flavored with scent leaves.",
+    "youtubeId": "UB904Y4ND0Y",
+    "steps": [
+      "Boil palm fruits until soft, then pound and extract the juice with warm water.",
+      "Boil the extract until it thickens and oil starts to rise to the top.",
+      "Add cooked meat, stockfish, and smoked fish.",
+      "Season with Banga spice (beletete), crayfish, and pepper.",
+      "Stir in chopped scent leaves and simmer for 5 minutes."
+    ]
+  },
+  {
+    "id": "local-14",
+    "title": "Nkowbi (Igbo)",
+    "image": "images/nkwobi.jpg",
+    "description": "Spicy cow foot delicacy in palm oil sauce.",
+    "youtubeId": "NNGZvgE4rks",
+    "steps": [
+      "Boil cow foot with onions and seasoning until very tender.",
+      "In a separate bowl, mix palm oil and potash water to create a yellow paste.",
+      "Add ground pepper, ugba, and ground ehuru (African nutmeg) to the paste.",
+      "Add the cooked cow foot and mix thoroughly.",
+      "Serve in a wooden bowl garnished with onion rings and utazi leaves."
+    ]
+  },
+  {
+    "id": "local-15",
+    "title": "Ofe Onugbu (Igbo)",
+    "image": "images/Ofe-Onugbu.png",
+    "description": "Bitterleaf soup cooked with cocoyam paste.",
+    "youtubeId": "evL4YHCsdho",
+    "steps": [
+      "Boil cocoyam until soft, then pound into a smooth, thick paste.",
+      "Wash bitterleaf repeatedly until almost all the bitterness is gone.",
+      "Add cocoyam paste to meat stock to thicken the soup.",
+      "Add palm oil, crayfish, smoked fish, and ogiri (locust bean paste).",
+      "Stir in the bitterleaf and simmer for 10 minutes until well incorporated."
+    ]
+  },
+  {
+    "id": "local-16",
+    "title": "Ofe Owerri (Igbo)",
+    "image": "images/Ofe-Owerri.jpg",
+    "description": "A rich, expensive vegetable soup from Owerri.",
+    "youtubeId": "O3NvCxgnCCI",
+    "steps": [
+      "Boil assorted meats and stockfish until tender.",
+      "Thicken the stock with cocoyam paste or achi.",
+      "Add palm oil, ground pepper, and crayfish.",
+      "Add chopped ugu (pumpkin leaves) and uziza leaves.",
+      "Let it simmer until the vegetables are cooked but still vibrant."
+    ]
+  },
+  {
+    "id": "local-17",
+    "title": "Ji Abari",
+    "image": "images/jiabari.jpg",
+    "description": "Traditional Igbo roasted yam with oil sauce.",
+    "youtubeId": "gnZMz3JJeho",
+    "steps": [
+      "Slice yam into thick rounds and grill or roast until soft and charred.",
+      "Heat palm oil in a small pan; do not bleach.",
+      "Add chopped onions, fresh peppers, and ground crayfish.",
+      "Stir in ugba and salt to taste.",
+      "Serve the hot roasted yam with the spicy oil sauce on the side."
+    ]
+  },
+  {
+    "id": "local-18",
+    "title": "Okpa (Igbo)",
+    "image": "images/Okpa.jpg",
+    "description": "Steamed Bambara nut flour pudding (Enugu specialty).",
+    "youtubeId": "jKowGLtt6T4",
+    "steps": [
+      "Sift Bambara nut flour into a bowl.",
+      "Slowly add palm oil and mix until the flour turns a consistent orange color.",
+      "Gradually add lukewarm water while whisking to avoid lumps.",
+      "Add ground pepper and salt (traditional Okpa uses very few ingredients).",
+      "Pour into banana leaves or nylon and boil for 45-60 minutes."
+    ]
+  },
+  {
+    "id": "local-19",
+    "title": "Masa (Hausa)",
+    "image": "images/masamasa.jpeg",
+    "description": "Fermented puff rice cakes.",
+    "youtubeId": "yt7upym4gDM",
+    "steps": [
+      "Soak short-grain rice overnight; blend with a little cooked rice and yeast.",
+      "Allow the batter to ferment in a warm place until it doubles in size.",
+      "Stir in sugar and a pinch of salt.",
+      "Grease a Masa pan and pour in the batter; fry until the bottom is golden.",
+      "Flip and cook the other side until it puffs up into a ball."
+    ]
+  },
+  {
+    "id": "local-20",
+    "title": "Tuwo Shinkafa (Hausa)",
+    "image": "images/tuwoshinka.jpg",
+    "description": "Soft rice swallow for Northern soups.",
+    "youtubeId": "BKUgOBK_ii8",
+    "steps": [
+      "Wash soft rice (shinkafa) and boil with plenty of water until it is overcooked.",
+      "Use a wooden spoon to mash the rice against the sides of the pot.",
+      "Continue mashing until it forms a smooth, sticky dough.",
+      "Cover and steam for 2-3 minutes.",
+      "Mould into balls and serve with Miyan Taushe or Miyan Kuka."
+    ]
+  },
+  {
+    "id": "local-21",
+    "title": "Miyan Taushe (Hausa)",
+    "image": "images/miyantaushe.jpeg",
+    "description": "Savory pumpkin soup with peanuts.",
+    "youtubeId": "6QZX4RR5WpY",
+    "steps": [
+      "Boil pumpkin pieces until very soft; mash into a puree.",
+      "Add meat, stock, and ground roasted peanuts (groundnut paste).",
+      "Stir in chopped spinach or yakwa leaves.",
+      "Add pepper, crayfish, and seasoning; simmer until the oil rises.",
+      "Serve hot with Tuwo Shinkafa or Masa."
+    ]
+  },
+  {
+    "id": "local-22",
+    "title": "Kilishi (Hausa)",
+    "image": "images/kilishi.png",
+    "description": "Spicy Nigerian beef jerky.",
+    "youtubeId": "0yWRWQC6eiw",
+    "steps": [
+      "Slice beef into paper-thin sheets.",
+      "Sun-dry the meat sheets for several hours.",
+      "Dip the dried meat into a paste of Labu (groundnut paste, spices, and honey).",
+      "Sun-dry again or roast over a low charcoal fire.",
+      "Continue roasting until the meat becomes crispy and the spice is baked in."
+    ]
+  },
+  {
+    "id": "local-23",
+    "title": "Miyan Kuka (Hausa)",
+    "image": "images/miyankuka.jpg",
+    "description": "Baobab leaf soup, a Northern staple.",
+    "youtubeId": "9mZxiy_bSVU",
+    "steps": [
+      "Boil meat and fish with onions and seasoning to create a rich stock.",
+      "Add palm oil, ground pepper, and crayfish to the stock.",
+      "Whisk in the Kuka (dried baobab leaf powder) slowly to avoid lumps.",
+      "Continue whisking until the soup is smooth and slightly thick.",
+      "Simmer for 5 minutes and serve with Tuwo."
+    ]
+  },
+  {
+    "id": "local-24",
+    "title": "Dan Wake (Hausa)",
+    "image": "images/dan-wake.jpg",
+    "description": "Bean flour dumplings served with oil and pepper.",
+    "youtubeId": "SuTnJSOdkEY",
+    "steps": [
+      "Mix bean flour with kuka and a little water to form a thick paste.",
+      "Drop small balls of the dough into boiling water.",
+      "Cook until the dumplings float to the surface (about 10 minutes).",
+      "Drain and rinse the dumplings in cold water.",
+      "Serve with ground cayenne pepper (Yaji), vegetable oil, and sliced vegetables."
+    ]
+  },
+  {
+    "id": "local-25",
+    "title": "Dodo (plantain)",
+    "image": "images/dodo.jpeg",
+    "description": "Sweet, golden-brown fried ripe plantains.",
+    "youtubeId": "S7Fs2a904HA",
+    "steps": [
+      "Select very ripe plantains (yellow with black spots).",
+      "Peel and slice into diagonal pieces or cubes.",
+      "Heat vegetable oil in a frying pan until hot but not smoking.",
+      "Fry the plantain slices in batches until golden brown on both sides.",
+      "Drain on paper towels and serve hot as a side or snack."
+    ]
+  },
+  {
+  "id": "local-26",
+  "title": "Nigerian Fried Rice (Party Style)",
+  "image": "images/friedrice.jpg",
+  "description": "A vibrant, savory rice dish stir-fried with colorful vegetables, liver, and aromatic spices.",
+  "youtubeId": "3Z6X6pmcO1k",
+  "steps": [
+    "Parboil the rice with curry powder, turmeric, and salt until it is about 70% cooked (still firm to the bite), then drain.",
+    "Boil the beef liver and kidney with onions and seasoning, then chop into tiny cubes and fry until slightly browned.",
+    "In a large wok or pot, heat butter or oil and sauté diced carrots, green beans, peas, and sweet corn with chopped habanero peppers.",
+    "Add the fried liver, prawns, and extra seasoning (curry, thyme, and bouillon) to the vegetable mix.",
+    "Stir-fry the parboiled rice in small batches with the vegetable/liver mix, tossing constantly on high heat to achieve that signature fried flavor.",
+    "Garnish with chopped spring onions and serve hot with fried chicken or plantain."
+  ]
+  }
+]
